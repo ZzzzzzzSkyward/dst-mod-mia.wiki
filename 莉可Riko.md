@@ -20,6 +20,8 @@ Attack Multiply: 0.7
 
 Born with an abyss hat and an abyss pot. Can make abyss backpack. Can make special delicious riko foods. 
 
+### 物品Items
+
 ![img](https://steamuserimages-a.akamaihd.net/ugc/859487587014356392/DDCD0692042ED2D135D72D76383320D0D28C3D6D/)探窟帽：效果同矿工帽，耐久为两倍，仅限莉可佩戴
 
 Abyss hat: Just a minerhat, its duration doubled, owned by Riko.
