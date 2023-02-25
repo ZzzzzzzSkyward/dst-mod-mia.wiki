@@ -22,9 +22,9 @@
 # 专属物品
 
 ![img](https://steamuserimages-a.akamaihd.net/ugc/862866465561838044/42BC7002DD6761DEB1ED7EBA066EA93577062A58/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C*%3A0)
-雷古头盔：带上以后可以消耗充能发射火葬炮，最大充能数为5，有轻微的防雨功能，仅雷古可用。
+雷古头盔：带上以后可以消耗充能发射火葬炮，最大充能数为5，有轻微的防雨功能，防御90%，仅雷古可用。
 
-Reg's Helmet：Max charge:5. A little waterproof. Only Reg can use it.
+Reg's Helmet：Max charge:5. A little waterproof， 90%protection. Only Reg can use it.
 
 ![img](https://steamuserimages-a.akamaihd.net/ugc/862866465561837468/D0C60F462DD653AD68EF2C60A75BBE9B1ED8427D/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C*%3A0)
 雷古披风：无耐久，极强的保温效果，饥饿消耗速率降低40%。
