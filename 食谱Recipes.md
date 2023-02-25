@@ -1,6 +1,8 @@
-# 莉可食谱
+# 莉可食谱Riko's
 
 **莉可食谱上的食物只能在探窟便携锅中制造。**
+
+**Riko's recipes are only available in Riko's cookpot**
 
 ![img](https://steamuserimages-a.akamaihd.net/ugc/859487587014353564/77F1E97D0C7DD138730FCDDABA73922CA2322842/)莉可爆弹：和名字一样的饭团。
 
