@@ -33,18 +33,3 @@ Reg's Helmet：Max charge:5. A little waterproof. Only Reg can use it.
 雷古披风：无耐久，极强的保温效果，饥饿消耗速率降低40%。
 
 Reg's Cloak：Can keep you warm. Can slow down hunger rate(40%).
-
-![img](https://steamuserimages-a.akamaihd.net/ugc/862866465561836469/4E93F19EA444694AAE8BA2FA50F7F865CA586823/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C*%3A0)
-无尽锤：基础攻击51，可用火药做燃料填充，每个火药填充5%。
-
-雷古使用时：消耗5%燃料使用无尽锤，攻击附带爆炸，造成150点伤害。
-
-莉可使用时：消耗0.5%燃料使用无尽锤，攻击时附带小爆炸，造成15点伤害。
-
-Lyza's pickaxe：Damge:49，Can take gunpowder as fuel. 1 gunpowder = 5% fuel.
-
-Used by Reg：consume 5 % fuel and deal 150 extra damage.
-
-Used by Riko：consume 0.5 % fuel and deal 15 extra damage.
-
-
