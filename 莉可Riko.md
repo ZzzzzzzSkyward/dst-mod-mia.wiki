@@ -10,6 +10,8 @@
 
 新增莉可特制美味食物，只能用探窟便携锅做出
 
+憧憬冒险
+
 Health：100
 
 Hunger：150
@@ -18,7 +20,13 @@ Sanity：100
 
 Attack Multiply: 0.7
 
-Born with an abyss hat and an abyss pot. Can make abyss backpack. Can make special delicious riko foods. 
+Born with an abyss hat and an abyss pot.
+
+Can make abyss backpack.
+
+Can make special delicious riko foods. 
+
+Willing to venture.
 
 ### 物品Items
 
