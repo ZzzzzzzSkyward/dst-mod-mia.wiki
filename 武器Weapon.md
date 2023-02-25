@@ -6,8 +6,12 @@
 
 其他人使用时：造成51点伤害。
 
+获取方法：迷宫翻宝箱，0.4%概率。
+
 Blaze Reap：:Takes gunpowder as fuel. 1 gunpowder = 5% fuel.
 
 Used by Reg：consume 5 % fuel and deal 150 damage.
 
 Used by others：deal 51 damage.
+
+How to acquire: search in the labyrinth, your chance is 0.4%.
