@@ -65,7 +65,7 @@ Has fruit & 2egg
 
 # 娜娜奇食谱Nanachi's Recipe
 
-### 奈落炖锅
+### 奈落炖锅Netherworld Stew
 ![img](https://steamuserimages-a.akamaihd.net/ugc/859487587014380982/B2F0A22288114CE8F23527E757F6DC7D845779C8/)
 
 > “这味道……像分泌物……”
