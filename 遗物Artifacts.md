@@ -2,6 +2,10 @@
 
 **Generally artifacts can be found in the labyrinth, the sunken treasure chests and Ancient Guardian's chest, with a considerably low chance.**
 
+> 目前只有远古迷宫宝箱能开出来。
+
+> Currently only labyrinth chests contain relics.
+
 > 今后可能会追加挖掘或采掘的设定  
 > 这些设定目前并未完成
 
@@ -46,7 +50,7 @@ It is a pair of scissors able to cut trees, crack rocks.
 
 Consumes large amount of hunger.
 
-### 延长寿命的酒Dipsy Aeon
+### 延长寿命的酒Eon Depth
 
 恢复满生命值，（旺达）阻止迅速衰老，治愈疾病。
 
@@ -58,17 +62,17 @@ Restores full health, (for Wanda) stops fast aging, cure disease.
 
 ### 鳞伞Scaled Umbrella
 
-莉可知道怎么制作，消耗60墨砂，8草绳索。
+莉可知道怎么制作，消耗1雨伞，60墨砂，8草绳索。可分解，最多分解出30墨砂。
 
 可以作为武器使用，耐久非常高。
 
-作为防具使用时100%抵抗伤害。
+作为防具使用时50%抵抗伤害。
 
-Craftable by Riko, the recipe is 60 Charcoal Sand + 8 ropes.
+Craftable by Riko, the recipe is 1 umbrella + 60 charcoal sand + 8 ropes. Destructible, returns at most 30 charcoal sand.
 
 Can be used as weapon with remarkable durability.
 
-When used as armor, absorbs 100% damage.
+When used as armor, absorbs 50% damage.
 
 ### 太阳玉Sun Sphere
 
