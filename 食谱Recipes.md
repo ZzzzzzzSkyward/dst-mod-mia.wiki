@@ -9,7 +9,7 @@
 
 ![img](https://steamuserimages-a.akamaihd.net/ugc/859487587014353564/77F1E97D0C7DD138730FCDDABA73922CA2322842/)
 
-和名字一样的饭团。
+> 和名字一样的饭团。
 
 有菜+无肉+无不可食用  
 +12生命/+62.5饥饿/+5理智
@@ -21,7 +21,7 @@ Has vegetable & no meat & no inedible
 
 ![img](https://steamuserimages-a.akamaihd.net/ugc/859487587014343123/53F65EF44F7B5AC7D57EB2D61362F652E7E05EA5/)
 
-味道超丰富！
+> 味道超丰富！
 
 1.5鱼&2肉&1苔藓  
 +60生命/+37.5饥饿/+33理智
@@ -79,3 +79,19 @@ Has fruit & 2egg
 +40Health/+50Hunger/-20Sanity
 
 The taste is very terrible... But beefalo will get 5% domestication after eating it.
+
+# 贝拉弗食谱Belaf's Recipe
+
+### 米蒂奶茶Mitty Tea
+
+> 这不是一道菜  
+> This is not a dish
+
+> 该食物尚未完成
+> This food is not finished
+
+1米蒂+消耗60%生命值上限  
+-/+10饥饿/[+5精神（贝拉弗）/-5精神（娜娜奇）/-（其他人）]
+
+1Mitty+Consumes 60% max health  
++10Hunger/Sanity[+5(Belaf)/-5(Nanachi)/0(Others)]
