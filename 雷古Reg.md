@@ -19,7 +19,7 @@
 > 火葬炮所到之处燃起火焰，对经过的单位造成800点伤害，并且会震慑到攻击到的怪物，使其丢失攻击目标（如果中了火葬炮还没死的话)。  
 > 用火葬炮后雷古会强制进入睡眠状态。
 
-# 专属物品
+# 初始物品 Starting Items
 
 ![img](https://steamuserimages-a.akamaihd.net/ugc/862866465561838044/42BC7002DD6761DEB1ED7EBA066EA93577062A58/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C*%3A0)
 雷古头盔：带上以后可以消耗充能发射火葬炮，最大充能数为5，有轻微的防雨功能，防御90%，仅雷古可用。
