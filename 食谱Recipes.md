@@ -90,8 +90,8 @@ The taste is very terrible... But beefalo will get 5% domestication after eating
 > 该食物尚未完成
 > This food is not finished
 
-1米蒂+消耗60%生命值上限  
+(拥有1米蒂)消耗60%生命值上限  
 -/+10饥饿/[+5精神（贝拉弗）/-5精神（娜娜奇）/-（其他人）]
 
-1Mitty+Consumes 60% max health  
+(Owns 1 Mitty) Consumes 60% max health  
 +10Hunger/Sanity[+5(Belaf)/-5(Nanachi)/0(Others)]
