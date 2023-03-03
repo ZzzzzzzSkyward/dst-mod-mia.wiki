@@ -62,17 +62,17 @@ Restores full health, (for Wanda) stops fast aging, cure disease.
 
 ### 鳞伞Scaled Umbrella
 
-莉可知道怎么制作，消耗1雨伞，60墨砂，8草绳索。可分解，最多分解出30墨砂。
+莉可知道怎么制作，消耗1雨伞，60墨砂，8草绳索。
 
-可以作为武器使用，耐久非常高。
+作为武器使用，耐久非常高，攻击距离略大。
 
-作为防具使用时50%抵抗伤害。
+作为防具使用时50%抵抗伤害，80%防雨，略耐热。
 
 Craftable by Riko, the recipe is 1 umbrella + 60 charcoal sand + 8 ropes. Destructible, returns at most 30 charcoal sand.
 
-Can be used as weapon with remarkable durability.
+Can be used as weapon with remarkable durability and a wider attack range.
 
-When used as armor, absorbs 50% damage.
+When used as armor, absorbs 50% damage, offers 80% waterproofness and medium insulation from heat.
 
 ### 太阳玉Sun Sphere
 
