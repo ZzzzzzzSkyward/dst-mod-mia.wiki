@@ -1,8 +1,8 @@
-生命：100
+生命：80
 
 饥饿：150
 
-理智：100
+理智：200
 
 弱小，攻击系数：0.7
 
@@ -12,7 +12,7 @@
 
 新增莉可特制美味食物，只能用探窟便携锅做出
 
-憧憬冒险
+憧憬冒险，夜晚理智值下降速率为0.2，降理智值光环速率为-0.3（上升）
 
 Health：100
 
@@ -28,7 +28,7 @@ Can make delver's backpack.
 
 Can make special delicious riko foods. 
 
-Willing to venture.
+Willing to venture. Nightly sanity drain multiplier is 0.2, Negative sanity aura multiplier is -0.3 (become positive).
 
 ### 物品Items
 
