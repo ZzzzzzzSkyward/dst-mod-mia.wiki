@@ -26,11 +26,15 @@ Can be used as pickaxe, the efficiency is 1.5.
 
 ### 墨砂Charcoal Sand
 
+![](https://raw.githubusercontent.com/ZzzzzzzSkyward/dst-mod-mia/relics/exported/mia_inventoryimages/charcoal_sand.png)
+
 三级遗物，莉可用于制作鳞伞。
 
 Riko use them to craft Scaled Umbrella.
 
 ### 结实累累的真球Fruitful Orb
+
+![](https://raw.githubusercontent.com/ZzzzzzzSkyward/dst-mod-mia/relics/exported/mia_inventoryimages/fruitful_orb.png)
 
 已知被提亚雷和德楚安格使用。用了之后增强体力。治疗伤口，但不能治愈疾病。
 
@@ -52,6 +56,8 @@ Consumes large amount of hunger.
 
 ### 延长寿命的酒Eon Depth
 
+![](https://raw.githubusercontent.com/ZzzzzzzSkyward/dst-mod-mia/relics/exported/mia_inventoryimages/longetivity_drink.png)
+
 恢复满生命值，（旺达）阻止迅速衰老，治愈疾病。
 
 Restores full health, (for Wanda) stops fast aging, cure disease.
@@ -61,6 +67,8 @@ Restores full health, (for Wanda) stops fast aging, cure disease.
 ???
 
 ### 鳞伞Scaled Umbrella
+
+![](https://raw.githubusercontent.com/ZzzzzzzSkyward/dst-mod-mia/relics/exported/mia_inventoryimages/scaled_umbrella.png)
 
 莉可知道怎么制作，消耗1雨伞，60墨砂，8草绳索。
 
@@ -81,6 +89,8 @@ When used as armor, absorbs 50% damage, offers 80% waterproofness and medium ins
 Dimly glows. When activated it shines, and fades with the elapse of time.
 
 ### 千人锲Thousand Man Pin
+
+![](https://raw.githubusercontent.com/ZzzzzzzSkyward/dst-mod-mia/relics/exported/mia_inventoryimages/thousand_pin.png)
 
 ???
 
