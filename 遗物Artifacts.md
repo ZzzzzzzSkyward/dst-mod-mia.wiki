@@ -92,7 +92,7 @@ Dimly glows. When activated it shines, and fades with the elapse of time.
 
 ![](https://raw.githubusercontent.com/ZzzzzzzSkyward/dst-mod-mia/relics/exported/mia_inventoryimages/thousand_pin.png)
 
-???
+仅能装备一个，根据插入皮肤的深度增强使用者力量，同时饿得更快。如果饥饿值归零的话，就无法再使用千人锲的力量了。
 
 ### 预测天气的风信鸡Tomorrow Signal
 
