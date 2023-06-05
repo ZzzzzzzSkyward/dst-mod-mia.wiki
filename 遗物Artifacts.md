@@ -16,21 +16,21 @@
 
 ![img](https://steamuserimages-a.akamaihd.net/ugc/862866465561836469/4E93F19EA444694AAE8BA2FA50F7F865CA586823/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C*%3A0)
 
-可用火药做燃料填充，每个火药填充5%。雷古使用时：消耗5%燃料使用无尽锤，攻击附带爆炸，造成150点伤害。其他人使用时：造成51点伤害。
+可用火药做燃料填充，每个火药填充5%。攻击力51。雷古使用时：消耗5%燃料使用无尽锤，攻击附带范围伤害，造成150点伤害。其他人使用时：消耗1%燃料，造成15点伤害。
 
-可以当稿子用，效率为1.5倍。
+可以当稿子用，效率为1.5倍，不消耗耐久。
 
-Takes gunpowder as fuel. 1 gunpowder = 5% fuel.Used by Reg：consume 5 % fuel and deal 150 damage.Used by others：deal 51 damage.
+Takes gunpowder as fuel. 1 gunpowder = 5% fuel. Default damage is 51. Used by Reg：consumes 5 % fuel and deals 150 damage.Used by others：consumes 1% fuel, deals 15 damage.
 
-Can be used as pickaxe, the efficiency is 1.5.
+Can be used as pickaxe, the efficiency is 1.5, doesn't lose durability.
 
 ### 墨砂Charcoal Sand
 
 ![](https://raw.githubusercontent.com/ZzzzzzzSkyward/dst-mod-mia/relics/exported/mia_inventoryimages/charcoal_sand.png)
 
-三级遗物，莉可用于制作鳞伞。
+三级遗物。
 
-Riko use them to craft Scaled Umbrella.
+Third grade artifact.
 
 ### 结实累累的真球Fruitful Orb
 
@@ -70,7 +70,7 @@ Restores full health, (for Wanda) stops fast aging, cure disease.
 
 ![](https://raw.githubusercontent.com/ZzzzzzzSkyward/dst-mod-mia/relics/exported/mia_inventoryimages/scaled_umbrella.png)
 
-莉可知道怎么制作，消耗1雨伞，60墨砂，8草绳索。
+<del>莉可知道怎么制作，消耗1雨伞，60墨砂，8草绳索。</del>
 
 作为武器使用，耐久非常高，攻击距离略大。
 
