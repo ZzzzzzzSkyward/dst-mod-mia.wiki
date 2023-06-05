@@ -19,6 +19,12 @@ Sanity: 200
 
 No perks designed.
 
+#### 初始物品 Starting Items
+
+普鲁修卡的帽子
+
+Prushka's Hat
+
 ### 作为生命回响之石 As Life Reverberating Stone
 
 生命：70
@@ -32,12 +38,6 @@ Health: 70
 Hunger: 100
 
 Sanity: 100
-
-#### 初始物品 Starting Items
-
-普鲁修卡的帽子
-
-Prushka's Hat
 
 ### 作为白笛 As White Whistle
 
