@@ -1,8 +1,8 @@
 # 莉可食谱Riko's Recipe
 
-**莉可食谱里的食物只能在探窟便携锅中制造。**
+**莉可食谱里的食物只能在探窟便携锅中烹饪，而且只有莉可会烹饪。**
 
-**Riko's recipes are only available in Delver's cookpot**
+**Riko's recipes are only available in Delver's cookpot, and only Riko knows the recipe.**
 
 
 ### 莉可爆弹Riko Bombs
@@ -64,6 +64,10 @@ Has fruit & 2egg
 +10Health/+12.5Hunger/+50Sanity
 
 # 娜娜奇食谱Nanachi's Recipe
+
+**只有娜娜奇会做**
+
+**Only Nanachi knows the recipe**
 
 ### 奈落炖锅Netherworld Stew
 ![img](https://steamuserimages-a.akamaihd.net/ugc/859487587014380982/B2F0A22288114CE8F23527E757F6DC7D845779C8/)
