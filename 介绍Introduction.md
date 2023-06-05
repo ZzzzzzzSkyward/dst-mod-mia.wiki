@@ -4,11 +4,11 @@
 
 娜娜奇，来自深渊底部的迷之生物，毛茸茸的闻起来很香很香。
 
-Riko, a lively and inquisitive girl, a trainee explorer, her dream is to catch up with her mother, become the legendary explorer "White Whistle".
+Riko, a lively and inquisitive girl, a apprentice delver, her dream is to catch up with her mother, become the legendary explorer "White Whistle".
 
 Reg, the humanoid-looking robot that Riko had found in the Abyss, has lost its memory.
 
-Nanachi, a furry creature from the bottom of the abyss. Smells good.
+Nanachi, a furry creature from deep in the abyss. Smells good.
 
 ![](https://steamuserimages-a.akamaihd.net/ugc/875247011336007368/97EF7F3ACEE802050FF9F7BA7BE8C854D5199267/?imw=637&imh=358)
 ![](https://steamuserimages-a.akamaihd.net/ugc/853856090826760882/41FCC7333C23D7056C7A0AC068655DC3DA1EE585/?imw=637&imh=358)
