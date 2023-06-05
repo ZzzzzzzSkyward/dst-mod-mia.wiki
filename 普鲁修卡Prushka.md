@@ -3,19 +3,19 @@
 
 ### 作为人 As Human
 
-生命：70
+生命：100
 
 饥饿：100
 
-理智：100
+理智：200
 
 没有设计什么特点
 
-Health: 70
+Health: 100
 
 Hunger: 100
 
-Sanity: 100
+Sanity: 200
 
 No perks designed.
 
@@ -35,11 +35,9 @@ Sanity: 100
 
 #### 初始物品 Starting Items
 
-（已装备）弹药筒Cartige
+普鲁修卡的帽子
 
-防御100%，无耐久。
-
-100% damage absorption, no durability.
+Prushka's Hat
 
 ### 作为白笛 As White Whistle
 
